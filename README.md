@@ -18,3 +18,6 @@
 
 
 This entry writes a one-sentence AgentQuest growth pitch to /output/entry.txt using the Python standard library.
+
+The pitch starts at a user's first check-in and gives the badge preview a home on their profile.
+The next day the same preview offers one action that records the daily check-in and claims the badge.
